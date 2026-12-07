@@ -4,6 +4,7 @@
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Linear_Regression-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Interactive_UI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data_Pipeline-150458?style=for-the-badge&logo=pandas&logoColor=white)
+LIVE :[https://bangladesh-agro-price-predictor.streamlit.app/]
 
 An end-to-end Machine Learning web application that predicts daily retail commodity prices (in BDT) and visualizes historical price fluctuations inspired by the **Department of Agricultural Marketing (DAM), Bangladesh** market structure.
 
