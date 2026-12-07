@@ -1,12 +1,13 @@
 # 🛒 DAM Product Price Predictor & Trend Analyzer
 
+[![Live App](https://img.shields.io/badge/Live_Demo-Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://bangladesh-agro-price-predictor.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Linear_Regression-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-Interactive_UI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data_Pipeline-150458?style=for-the-badge&logo=pandas&logoColor=white)
-! LIVE :[https://bangladesh-agro-price-predictor.streamlit.app/]
 
 An end-to-end Machine Learning web application that predicts daily retail commodity prices (in BDT) and visualizes historical price fluctuations inspired by the **Department of Agricultural Marketing (DAM), Bangladesh** market structure.
+
+🔗 **Live Application:** (https://bangladesh-agro-price-predictor.streamlit.app/)
 
 ---
 
@@ -28,7 +29,7 @@ An end-to-end Machine Learning web application that predicts daily retail commod
 | **Web Scraping** | `Requests`, `BeautifulSoup4` | Fetching and parsing DAM market price HTML tables |
 | **Machine Learning** | `Scikit-Learn` | `OneHotEncoder`, `ColumnTransformer`, `Pipeline`, `LinearRegression`, MAE & $R^2$ evaluation |
 | **Model Serialization** | `Joblib` | Saving and loading the trained inference pipeline (`price_model.joblib`) |
-| **Web Frontend** | `Streamlit` | Interactive UI, KPI metric cards, trend line charts, and data tables |
+| **Web Frontend & Cloud** | `Streamlit`, `Streamlit Community Cloud` | Interactive UI, KPI metric cards, trend line charts, and cloud deployment |
 
 ---
 
@@ -54,7 +55,7 @@ An end-to-end Machine Learning web application that predicts daily retail commod
                                   v
 +-------------------------------------------------------------------+
 |                 3. STREAMLIT PRESENTATION LAYER                   |
-|  User Inputs (Product, Market, Date)                              |
+|  Live Web UI (bangladesh-agro-price-predictor.streamlit.app)      |
 |     ├──► Real-Time Price Prediction (BDT) + Avg Delta KPI         |
 |     ├──► Interactive Historical Price Trend Chart                 |
 |     └──► Recent Market Records Table                              |
